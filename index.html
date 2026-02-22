@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Careers at PRIYANKAA PVT. LTD</title>
+    <style>
+        /* --- CSS VARIABLES & RESET --- */
+        :root {
+            --primary-color: #2c3e50; /* Navy Blue */
+            --accent-color: #e74c3c;  /* Red Accent */
+            --light-bg: #f4f7f6;
+            --text-color: #333;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-bg);
+        }
+
+        /* --- HEADER --- */
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--accent-color);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #c0392b;
+        }
+
+        /* --- CEO MESSAGE --- */
+        .ceo-section {
+            background-color: var(--white);
+            padding: 4rem 5%;
+            text-align: center;
+        }
+
+        .ceo-container {
+            max-width: 800px;
+            margin: 0 auto;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 20px;
+            text-align: left;
+        }
+
+        .ceo-quote {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #555;
+            margin-bottom: 1rem;
+        }
+
+        .ceo-name {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--primary-color);
+        }
+
+        .ceo-title {
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        /* --- JOB OPENINGS --- */
+        .jobs-section {
+            padding: 4rem 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary-color);
+        }
+
+        .jobs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .job-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            border-top: 4px solid var(--primary-color);
+        }
+
+        .job-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .job-title {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .job-details {
+            color: #777;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            display: flex;
+            gap: 15px;
+        }
+
+        /* --- APPLICATION FORM --- */
+        .apply-section {
+            background-color: var(--white);
+            padding: 4rem 5%;
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: auto;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav ul { display: none; } /* Simplified for mobile demo */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">PRIYANKAA PVT. LTD</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#jobs">Careers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Innovate With Us</h1>
+        <p>Join a team of visionaries dedicated to excellence. Your future begins at PRIYANKAA PVT. LTD.</p>
+        <a href="#jobs" class="btn">View Openings</a>
+    </section>
+
+    <section class="ceo-section" id="about">
+        <h2 class="section-title">Leadership Vision</h2>
+        <div class="ceo-container">
+            <p class="ceo-quote">
+                "At PRIYANKAA PVT. LTD, we don't just hire employees; we welcome partners in our journey towards innovation. We believe that talent is our greatest asset, and we are committed to fostering an environment where every individual can thrive and lead."
+            </p>
+            <div class="ceo-name">Priyanka D.</div>
+            <div class="ceo-title">CEO & Founder</div>
+        </div>
+    </section>
+
+    <section class="jobs-section" id="jobs">
+        <h2 class="section-title">Current Opportunities</h2>
+        <div class="jobs-grid">
+            <div class="job-card">
+                <h3 class="job-title">Senior Software Developer</h3>
+                <div class="job-details">
+                    <span>Full-Time</span>
+                    <span>•</span>
+                    <span>Remote/Hybrid</span>
+                </div>
+                <p>We are looking for an experienced developer to lead our tech team. Proficiency in Python and React is required.</p>
+                <br>
+                <a href="#contact" style="color: var(--accent-color); text-decoration: none; font-weight: bold;">Apply Now &rarr;</a>
+            </div>
+
+            <div class="job-card">
+                <h3 class="job-title">HR Manager</h3>
+                <div class="job-details">
+                    <span>Full-Time</span>
+                    <span>•</span>
+                    <span>On-Site</span>
+                </div>
+                <p>Manage recruitment, employee relations, and company culture. Must have 5+ years of experience in HR.</p>
+                <br>
+                <a href="#contact" style="color: var(--accent-color); text-decoration: none; font-weight: bold;">Apply Now &rarr;</a>
+            </div>
+
+            <div class="job-card">
+                <h3 class="job-title">Digital Marketing Specialist</h3>
+                <div class="job-details">
+                    <span>Contract</span>
+                    <span>•</span>
+                    <span>Remote</span>
+                </div>
+                <p>Drive our brand visibility through SEO, social media, and content marketing strategies.</p>
+                <br>
+                <a href="#contact" style="color: var(--accent-color); text-decoration: none; font-weight: bold;">Apply Now &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="apply-section" id="contact">
+        <h2 class="section-title">Apply Now</h2>
+        <div class="form-container">
+            <form>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label for="position">Position Applying For</label>
+                    <select id="position">
+                        <option value="developer">Senior Software Developer</option>
+                        <option value="hr">HR Manager</option>
+                        <option value="marketing">Digital Marketing Specialist</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="resume">Upload Resume / CV</label>
+                    <input type="file" id="resume" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Cover Letter / Message</label>
+                    <textarea id="message" rows="4" placeholder="Tell us why you are a good fit..."></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 PRIYANKAA PVT. LTD. All Rights Reserved.</p>
+        <p>Leadership: Priyanka D, CEO</p>
+    </footer>
+
+</body>
+</html>
